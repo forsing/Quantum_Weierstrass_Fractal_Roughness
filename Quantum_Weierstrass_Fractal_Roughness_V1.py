@@ -50,9 +50,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3226,17 +3226,17 @@ Collective Dispersion | Exhaustive Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54780338
 TEST       | NLL 16.54862426
-NEXT       | 04 07 17 24 28 36 39
+NEXT       | 04 x 17 y 28 z 39
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54555259
 TEST       | NLL 16.55436335
-NEXT       | 01 05 06 08 10 33 39
+NEXT       | 01 x 06 y 10 z 39
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54013434
 TEST       | NLL 16.55820985
-NEXT       | 08 13 14 26 32 35 39
+NEXT       | 08 x 14 y 32 z 39
 
 ==================================================================
 """
